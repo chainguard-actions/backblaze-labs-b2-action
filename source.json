@@ -4,8 +4,13 @@
   "version": "v1.1.0",
   "commit_sha": "1678a4d7217a31606ec58d046be5ad189e1ee5cc",
   "url": "https://github.com/backblaze-labs/b2-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/backblaze-labs/b2-action/v1.1.0/sha256-ef672af231a2fdc69603092444744d96ea8b7980f346831cb2c2fed03af8089e.tar.gz",
+    "sha256": "ef672af231a2fdc69603092444744d96ea8b7980f346831cb2c2fed03af8089e",
+    "size_bytes": 752426
+  }
 }
